@@ -165,7 +165,7 @@ export const GUNS = [
   { id: 'WARDEN', type: 'กระสุนจริง', text: 'ไรเฟิลจู่โจม แม่นและสมดุล', how: 'slug', cd: .092, d: 3, n: 1, sp: .004, v: 78, mag: 40, rl: 1.7, kick: .8, heat: .10, c: warm, em: 2.4, bar: [5, 7, 6] },
   { id: 'VIPER-9', type: 'ไฟฟ้า', text: 'ปืนกลมือ ยิงรัว โดนแล้วไฟแตก', how: 'bolt', cd: .068, d: 2.1, n: 1, sp: .016, v: 58, mag: 100, rl: 1.5, kick: .45, heat: .06, c: blue, em: 3, bar: [3, 9, 10] },
   { id: 'REAPER', type: 'พลาสมา', text: 'ลูกซองแฝด รุนแรงระยะประชิด', how: 'plasma', cd: .62, d: 3.1, n: 9, sp: .13, v: 46, l: 9, mag: 8, rl: 2.0, kick: 1.5, heat: .34, c: orange, em: 3, bar: [9, 3, 3] },
-  { id: 'LONGINUS', type: 'กระสุนจริง ความเร็วสูง', text: 'เรลกัน ยิงทะลุทั้งแถว', how: 'rail', cd: .95, d: 24, n: 1, sp: 0, mag: 6, rl: 2.5, kick: 1.5, heat: .45, c: blue, em: 3, bar: [10, 2, 2] },
+  { id: 'LONGINUS', type: 'กระสุนจริง ความเร็วสูง', text: 'เรลกัน นัดเดียวตาย ทะลุทั้งแถว', how: 'rail', cd: .95, d: 150, n: 1, sp: 0, mag: 6, rl: 2.5, kick: 1.5, heat: .45, c: blue, em: 3, bar: [10, 2, 2] },
   { id: 'RAGNAROK', type: 'พลาสมา', text: 'ลูกพลังงาน ระเบิดเป็นวง', how: 'blob', cd: .85, d: 17, n: 1, sp: .004, v: 17, l: 18, mag: 6, rl: 2.6, kick: 1.3, heat: .32, c: orange, em: 2.4, bar: [9, 2, 2] },
   { id: 'TEMPEST', type: 'ไฟฟ้า', text: 'สายฟ้า ช็อตต่อกันได้ 5 ตัว', how: 'arc', cd: .24, d: 5, n: 1, sp: 0, mag: 100, rl: 2.6, kick: .35, heat: .13, c: blue, em: 3, bar: [6, 5, 10] },
   { id: 'BASTION', type: 'กระสุนจริง สายพาน', text: 'ปืนกลเบา ดีดแรงมากถ้าไม่ตั้งขาทราย', how: 'slug', cd: .078, d: 3.6, n: 1, sp: .010, v: 82, mag: 120, rl: 3.6, kick: 3.1, heat: .07, c: warm, em: 2.4, bar: [6, 9, 10] },
